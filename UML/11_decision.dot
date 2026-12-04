@@ -1,0 +1,16 @@
+digraph G { rankdir=TB; graph [pad=.15,bgcolor="white"]; node [shape=box,style="rounded,filled",fillcolor="#e7f0f7",color="#54758a",fontname="DejaVu Sans",fontsize=11]; edge [fontname="DejaVu Sans",fontsize=10,color="#64748b"]; start [shape=circle,label="",width=.17,fillcolor="#263746"]; end [shape=doublecircle,label="",width=.22,fillcolor="#263746"];
+p0 [label="Адміністратор вибирає заявку"];
+start -> p0;
+p1 [label="Надіслати APPROVE / REJECT"];
+p0 -> p1;
+q [shape=diamond,label="Підтвердити?",fillcolor="#fff0d9"];
+p1 -> q;
+y0 [label="Перевірити місце та створити поселення"];
+q -> y0 [label="Так"];
+y1 [label="Змінити статус на approved у транзакції"];
+y0 -> y1;
+y1 -> end;
+n0 [label="Змінити статус на rejected"];
+q -> n0 [label="Ні"];
+n0 -> end;
+}

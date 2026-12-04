@@ -1,0 +1,3 @@
+<Window x:Class="Dormitory.Client.CheckInDialog" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Поселення студента" Width="460" Height="250" ResizeMode="NoResize" WindowStartupLocation="CenterOwner">
+ <StackPanel Margin="20"><TextBlock Text="Студент"/><ComboBox x:Name="StudentBox" ItemsSource="{Binding Students}" DisplayMemberPath="Label" SelectedValuePath="Id"/><TextBlock Text="Кімната"/><ComboBox x:Name="RoomBox" ItemsSource="{Binding Rooms}" DisplayMemberPath="Label" SelectedValuePath="Id"/><StackPanel Orientation="Horizontal"><Button Content="Поселити" Click="Save" IsDefault="True"/><Button Content="Скасувати" IsCancel="True"/></StackPanel></StackPanel>
+</Window>

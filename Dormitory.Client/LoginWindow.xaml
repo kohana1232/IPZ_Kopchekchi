@@ -1,0 +1,15 @@
+<Window x:Class="Dormitory.Client.LoginWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Гуртожиток — вхід" Width="450" Height="650" WindowStartupLocation="CenterScreen">
+ <ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="28">
+  <TextBlock Text="Вхід до системи" FontSize="24" FontWeight="Bold" Margin="0,0,0,18"/>
+  <TextBlock Text="Логін (латиницею)"/><TextBox x:Name="Login" Margin="0,4,0,12"/>
+  <TextBlock Text="Пароль (від 8 символів)"/><PasswordBox x:Name="Password" Margin="0,4,0,12"/>
+  <Button Content="Увійти" Click="EnterClick"/>
+  <Separator Margin="0,10"/>
+  <TextBlock Text="Реєстрація нового студента" FontWeight="Bold"/>
+  <TextBlock Text="ПІБ"/><TextBox x:Name="FullName" Margin="0,4,0,8"/>
+  <TextBlock Text="Група"/><TextBox x:Name="GroupName" Margin="0,4,0,8"/>
+  <TextBlock Text="Студентський квиток"/><TextBox x:Name="Card" Margin="0,4,0,8"/>
+  <Button Content="Зареєструватися" Click="RegisterClick"/>
+  <TextBlock x:Name="Status" TextWrapping="Wrap" Margin="0,8"/>
+ </StackPanel></ScrollViewer>
+</Window>

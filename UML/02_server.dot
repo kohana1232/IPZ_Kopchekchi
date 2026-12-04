@@ -1,0 +1,22 @@
+digraph G {rankdir=LR; graph [bgcolor="white",pad=.2]; node [fontname="DejaVu Sans",fontsize=11]; edge [fontname="DejaVu Sans",arrowhead=none,color="#64748b"];
+client [shape=plaintext,label="TCP-клієнт"];
+db [shape=plaintext,label="SQLite"];
+subgraph cluster_system { label="Система гуртожитку"; color="#94a3b8"; fontname="DejaVu Sans"; node [shape=ellipse,style=filled,fillcolor="#e7f0f7",color="#54758a"];
+u0 [label="Перевірити логін / токен"];
+u1 [label="Перевірити роль"];
+u2 [label="Обробити запит"];
+u3 [label="Повернути відповідь"];
+u4 [label="Зчитати записи"];
+u5 [label="Змінити записи"];
+u6 [label="Перевірити обмеження"];
+u7 [label="Зберегти рішення транзакцією"];
+}
+client -> u0;
+client -> u1;
+client -> u2;
+client -> u3;
+db -> u4;
+db -> u5;
+db -> u6;
+db -> u7;
+}

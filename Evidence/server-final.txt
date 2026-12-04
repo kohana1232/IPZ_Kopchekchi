@@ -1,0 +1,31 @@
+Dormitory server: 127.0.0.1:5050
+Database: /tmp/tmpvtqycta6/demo.db
+PING -> True: Сервер доступний.
+REGISTER -> True: Студента зареєстровано. Тепер увійдіть.
+LOGIN -> True: Вхід виконано.
+ROOMS -> True: ROOMS
+MY_SETTLEMENTS -> True: MY_SETTLEMENTS
+APPLICATIONS -> True: APPLICATIONS
+ROOMS -> True: ROOMS
+MY_SETTLEMENTS -> True: MY_SETTLEMENTS
+APPLICATIONS -> True: APPLICATIONS
+APPLY -> True: Заявку подано.
+ROOMS -> True: ROOMS
+MY_SETTLEMENTS -> True: MY_SETTLEMENTS
+APPLICATIONS -> True: APPLICATIONS
+LOGOUT -> True: Вихід виконано.
+LOGIN -> True: Вхід виконано.
+ROOMS -> True: ROOMS
+STUDENTS -> True: STUDENTS
+SETTLEMENTS -> True: SETTLEMENTS
+APPLICATIONS -> True: APPLICATIONS
+APPROVE -> True: Заявку підтверджено.
+ROOMS -> True: ROOMS
+STUDENTS -> True: STUDENTS
+SETTLEMENTS -> True: SETTLEMENTS
+APPLICATIONS -> True: APPLICATIONS
+LOGOUT -> True: Вихід виконано.
+LOGIN -> True: Вхід виконано.
+ROOMS -> True: ROOMS
+MY_SETTLEMENTS -> True: MY_SETTLEMENTS
+APPLICATIONS -> True: APPLICATIONS

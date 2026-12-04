@@ -1,0 +1,3 @@
+<Window x:Class="Dormitory.Client.RoomDialog" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Кімната" Width="430" Height="270" ResizeMode="NoResize" WindowStartupLocation="CenterOwner">
+ <StackPanel Margin="20"><TextBlock Text="Номер кімнати"/><TextBox Text="{Binding Number,UpdateSourceTrigger=PropertyChanged}"/><TextBlock Text="Кількість місць"/><TextBox Text="{Binding CapacityText,UpdateSourceTrigger=PropertyChanged}"/><StackPanel Orientation="Horizontal"><Button Content="Зберегти" Click="Save" IsDefault="True"/><Button Content="Скасувати" IsCancel="True"/></StackPanel></StackPanel>
+</Window>

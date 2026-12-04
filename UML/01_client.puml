@@ -1,0 +1,26 @@
+@startuml
+left to right direction
+actor "Адміністратор" as admin
+actor "Студент" as student
+rectangle "Система гуртожитку" {
+usecase "Увійти / вийти" as U0
+usecase "Керувати кімнатами" as U1
+usecase "Керувати студентами" as U2
+usecase "Поселити / виселити" as U3
+usecase "Розглянути заявки" as U4
+usecase "Зареєструватися" as U5
+usecase "Переглянути кімнати" as U6
+usecase "Подати заявку" as U7
+usecase "Переглянути власну історію" as U8
+}
+admin -- U0
+admin -- U1
+admin -- U2
+admin -- U3
+admin -- U4
+student -- U5
+student -- U0
+student -- U6
+student -- U7
+student -- U8
+@enduml

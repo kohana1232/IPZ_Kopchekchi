@@ -1,0 +1,23 @@
+@startuml
+left to right direction
+actor "TCP-клієнт" as client
+actor "SQLite" as db
+rectangle "Система гуртожитку" {
+usecase "Перевірити логін / токен" as U0
+usecase "Перевірити роль" as U1
+usecase "Обробити запит" as U2
+usecase "Повернути відповідь" as U3
+usecase "Зчитати записи" as U4
+usecase "Змінити записи" as U5
+usecase "Перевірити обмеження" as U6
+usecase "Зберегти рішення транзакцією" as U7
+}
+client -- U0
+client -- U1
+client -- U2
+client -- U3
+db -- U4
+db -- U5
+db -- U6
+db -- U7
+@enduml

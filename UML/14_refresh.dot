@@ -1,0 +1,16 @@
+digraph G { rankdir=TB; graph [pad=.15,bgcolor="white"]; node [shape=box,style="rounded,filled",fillcolor="#e7f0f7",color="#54758a",fontname="DejaVu Sans",fontsize=11]; edge [fontname="DejaVu Sans",fontsize=10,color="#64748b"]; start [shape=circle,label="",width=.17,fillcolor="#263746"]; end [shape=doublecircle,label="",width=.22,fillcolor="#263746"];
+p0 [label="Очікувати 3 секунди"];
+start -> p0;
+p1 [label="Перевірити, чи немає діалогу / операції"];
+p0 -> p1;
+q [shape=diamond,label="Клієнт вільний?",fillcolor="#fff0d9"];
+p1 -> q;
+y0 [label="Надіслати дозволені запити"];
+q -> y0 [label="Так"];
+y1 [label="Оновити таблиці"];
+y0 -> y1;
+y1 -> end;
+n0 [label="Пропустити цикл"];
+q -> n0 [label="Ні"];
+n0 -> end;
+}

@@ -1,0 +1,20 @@
+digraph G { rankdir=TB; graph [pad=.15,bgcolor="white"]; node [shape=box,style="rounded,filled",fillcolor="#e7f0f7",color="#54758a",fontname="DejaVu Sans",fontsize=11]; edge [fontname="DejaVu Sans",fontsize=10,color="#64748b"]; start [shape=circle,label="",width=.17,fillcolor="#263746"]; end [shape=doublecircle,label="",width=.22,fillcolor="#263746"];
+p0 [label="Ввести логін та пароль"];
+start -> p0;
+p1 [label="Надіслати LOGIN"];
+p0 -> p1;
+p2 [label="Перевірити хеш пароля"];
+p1 -> p2;
+q [shape=diamond,label="Дані правильні?",fillcolor="#fff0d9"];
+p2 -> q;
+y0 [label="Видати токен та роль"];
+q -> y0 [label="Так"];
+y1 [label="Відкрити відповідний кабінет"];
+y0 -> y1;
+y1 -> end;
+n0 [label="Повернути помилку"];
+q -> n0 [label="Ні"];
+n1 [label="Залишитися у вікні входу"];
+n0 -> n1;
+n1 -> end;
+}

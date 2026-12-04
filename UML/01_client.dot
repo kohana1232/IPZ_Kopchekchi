@@ -1,0 +1,25 @@
+digraph G {rankdir=LR; graph [bgcolor="white",pad=.2]; node [fontname="DejaVu Sans",fontsize=11]; edge [fontname="DejaVu Sans",arrowhead=none,color="#64748b"];
+admin [shape=plaintext,label="Адміністратор"];
+student [shape=plaintext,label="Студент"];
+subgraph cluster_system { label="Система гуртожитку"; color="#94a3b8"; fontname="DejaVu Sans"; node [shape=ellipse,style=filled,fillcolor="#e7f0f7",color="#54758a"];
+u0 [label="Увійти / вийти"];
+u1 [label="Керувати кімнатами"];
+u2 [label="Керувати студентами"];
+u3 [label="Поселити / виселити"];
+u4 [label="Розглянути заявки"];
+u5 [label="Зареєструватися"];
+u6 [label="Переглянути кімнати"];
+u7 [label="Подати заявку"];
+u8 [label="Переглянути власну історію"];
+}
+admin -> u0;
+admin -> u1;
+admin -> u2;
+admin -> u3;
+admin -> u4;
+student -> u5;
+student -> u0;
+student -> u6;
+student -> u7;
+student -> u8;
+}
